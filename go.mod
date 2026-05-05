@@ -7,7 +7,7 @@ require (
 	github.com/aws/aws-sdk-go v1.44.61
 	github.com/beevik/etree v1.1.0
 	github.com/fatih/color v1.9.0 // indirect
-	github.com/google/uuid v1.2.0
+	github.com/google/uuid v1.6.0
 	github.com/hashicorp/aws-sdk-go-base v0.7.1
 	github.com/hashicorp/go-cleanhttp v0.5.2
 	github.com/hashicorp/go-cty v1.4.1-0.20200414143053-d3edf31b6320
